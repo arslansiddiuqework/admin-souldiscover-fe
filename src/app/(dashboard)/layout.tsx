@@ -13,6 +13,7 @@ const routePermissions: { [key: string]: string } = {
   "/wellness": "users.read",
   "/assessments": "users.read",
   "/consultations": "users.read",
+  "/inbox": "users.read",
   "/engagement": "analytics.read",
   "/ai-usage": "analytics.read",
   "/emergency": "emergency.read",

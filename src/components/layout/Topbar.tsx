@@ -14,6 +14,7 @@ const PAGE_TITLES: Record<string, string> = {
   "/wellness": "Wellness",
   "/assessments": "Assessments",
   "/consultations": "Consultations",
+  "/inbox": "Inbox",
   "/engagement": "Engagement",
   "/ai-usage": "AI Usage",
   "/emergency": "Emergency",
