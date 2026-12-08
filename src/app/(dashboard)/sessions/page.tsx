@@ -408,7 +408,7 @@ export default function SessionsPage() {
                         <h3 className="line-clamp-1 text-sm font-semibold text-[#49263D] transition-colors group-hover:text-[#B74783]">
                           {user.name || "Unknown User"}
                         </h3>
-                        <p className="mt-0.5 line-clamp-1 font-mono text-[10px] text-on-surface-variant/75">
+                        <p className="mt-0.5 truncate font-mono text-[10px] text-on-surface-variant/75" title={user.email}>
                           {user.email}
                         </p>
                       </div>
